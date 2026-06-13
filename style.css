@@ -1,0 +1,184 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f3f3f3;
+    padding:30px;
+}
+
+.whiteboard{
+    max-width:1400px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+/* HEADER */
+
+.header{
+    grid-column:1/-1;
+    text-align:center;
+}
+
+.title-box{
+    background:#ffffff;
+    border:5px solid #444;
+    border-radius:25px;
+    padding:30px;
+    box-shadow:6px 6px 0 #444;
+}
+
+.title-box h1{
+    font-family:'Patrick Hand', cursive;
+    font-size:3rem;
+    color:#6a4cff;
+}
+
+.title-box h2{
+    font-family:'Patrick Hand', cursive;
+    font-size:2.5rem;
+    color:#ff5e7e;
+}
+
+.title-box p{
+    margin-top:10px;
+    color:#555;
+    font-size:1rem;
+}
+
+/* COMMON CARD */
+
+.card{
+    padding:25px;
+    border-radius:25px;
+    box-shadow:6px 6px 0 rgba(0,0,0,0.15);
+    transition:0.3s ease;
+    transform:rotate(-1deg);
+}
+
+.card:hover{
+    transform:rotate(0deg) translateY(-8px);
+}
+
+/* CARD COLORS */
+
+.purple{
+    background:#e9ddff;
+}
+
+.blue{
+    background:#dceeff;
+}
+
+.yellow{
+    background:#fff6bf;
+}
+
+.green{
+    background:#dfffdc;
+}
+
+.pink{
+    background:#ffdce8;
+}
+
+.orange{
+    background:#ffe3c9;
+}
+
+.red{
+    background:#ffd7d7;
+}
+
+.mint{
+    background:#d9fff7;
+}
+
+.contact{
+    background:#f0f0f0;
+}
+
+/* HEADINGS */
+
+.card h2,
+.featured-project h2{
+    font-family:'Patrick Hand', cursive;
+    font-size:2rem;
+    margin-bottom:15px;
+    color:#333;
+}
+
+/* PARAGRAPHS */
+
+.card p{
+    line-height:1.8;
+    color:#444;
+}
+
+/* LISTS */
+
+.card ul{
+    padding-left:20px;
+}
+
+.card ul li{
+    margin-bottom:12px;
+    line-height:1.6;
+    color:#444;
+}
+
+/* FEATURED PROJECT */
+
+.featured-project{
+    background:#ffffff;
+    border:4px dashed #6a4cff;
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    box-shadow:6px 6px 0 rgba(0,0,0,0.15);
+}
+
+.featured-project h3{
+    color:#6a4cff;
+    margin:15px 0;
+    font-size:1.5rem;
+}
+
+.featured-project p{
+    color:#555;
+    line-height:1.8;
+}
+
+/* CONTACT */
+
+.contact p{
+    margin-bottom:12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    .title-box h1{
+        font-size:2.2rem;
+    }
+
+    .title-box h2{
+        font-size:1.8rem;
+    }
+
+    .card,
+    .featured-project{
+        padding:20px;
+    }
+
+}
